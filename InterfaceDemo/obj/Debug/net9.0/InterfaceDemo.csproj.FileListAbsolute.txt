@@ -1,0 +1,14 @@
+H:\InterfaceDemo\bin\Debug\net9.0\InterfaceDemo.exe
+H:\InterfaceDemo\bin\Debug\net9.0\InterfaceDemo.deps.json
+H:\InterfaceDemo\bin\Debug\net9.0\InterfaceDemo.runtimeconfig.json
+H:\InterfaceDemo\bin\Debug\net9.0\InterfaceDemo.dll
+H:\InterfaceDemo\bin\Debug\net9.0\InterfaceDemo.pdb
+H:\InterfaceDemo\obj\Debug\net9.0\InterfaceDemo.GeneratedMSBuildEditorConfig.editorconfig
+H:\InterfaceDemo\obj\Debug\net9.0\InterfaceDemo.AssemblyInfoInputs.cache
+H:\InterfaceDemo\obj\Debug\net9.0\InterfaceDemo.AssemblyInfo.cs
+H:\InterfaceDemo\obj\Debug\net9.0\InterfaceDemo.csproj.CoreCompileInputs.cache
+H:\InterfaceDemo\obj\Debug\net9.0\InterfaceDemo.dll
+H:\InterfaceDemo\obj\Debug\net9.0\refint\InterfaceDemo.dll
+H:\InterfaceDemo\obj\Debug\net9.0\InterfaceDemo.pdb
+H:\InterfaceDemo\obj\Debug\net9.0\InterfaceDemo.genruntimeconfig.cache
+H:\InterfaceDemo\obj\Debug\net9.0\ref\InterfaceDemo.dll
